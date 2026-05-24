@@ -28,7 +28,7 @@
     "diff": "^9.0.0",
     "highlight.js": "^11.11.1",
     "katex": "^0.16.47",
-    "marked": "^18.0.3",
+    "marked": "^18.0.4",
     "mermaid": "^11.13.0"
   },
   "devDependencies": {
