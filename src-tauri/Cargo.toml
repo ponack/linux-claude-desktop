@@ -29,7 +29,7 @@ tauri-plugin-notification = "2"
 tauri-plugin-global-shortcut = "2"
 tauri-plugin-deep-link = "2"
 zbus = "5"
-portable-pty = "0.8"
+portable-pty = "0.9"
 zip = { version = "8", default-features = false, features = ["deflate"] }
 sha2 = "0.10"
 hmac = "0.12"
