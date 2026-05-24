@@ -34,7 +34,7 @@ zip = { version = "8", default-features = false, features = ["deflate"] }
 sha2 = "0.10"
 hmac = "0.12"
 hex = "0.4"
-axum = { version = "0.7", features = ["json", "macros"] }
+axum = { version = "0.8", features = ["json", "macros"] }
 tower-http = { version = "0.6", features = ["cors"] }
 qrcode = "0.14"
 
